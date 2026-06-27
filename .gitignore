@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+base_analitica_techvendas.csv
+.venv/
+venv/
+teste_conexao.py
